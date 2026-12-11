@@ -1,0 +1,30 @@
+{
+  "model_name": "densenet121",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "total_params": 6957956,
+  "trainable_params": 6957956,
+  "epochs_configured": 40,
+  "epochs_ran": 17,
+  "best_epoch": 7,
+  "best_val_loss": 0.959515,
+  "best_val_acc": 0.681648,
+  "best_val_macro_f1": 0.671128,
+  "training_time_sec": 968.04,
+  "training_time_str": "16 dk 08 sn",
+  "hyperparams": {
+    "batch_size": 16,
+    "lr": 0.0001,
+    "weight_decay": 0.0005,
+    "dropout": 0.3,
+    "label_smoothing": 0.1,
+    "patience": 10,
+    "monitor": "val_macro_f1",
+    "image_size": 224,
+    "use_class_weights": true,
+    "use_amp": true,
+    "seed": 42
+  },
+  "checkpoint_path": "C:\\Users\\Acer\\Desktop\\MakineÖğrenmesiProje\\outputs\\checkpoints\\densenet121_best.pth",
+  "history_csv_path": "C:\\Users\\Acer\\Desktop\\MakineÖğrenmesiProje\\outputs\\logs\\densenet121_history.csv"
+}

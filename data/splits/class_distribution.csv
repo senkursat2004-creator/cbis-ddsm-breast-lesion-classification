@@ -1,0 +1,6 @@
+Sınıf No,Sınıf Adı,Eğitim (Görüntü),Doğrulama (Görüntü),Test (Görüntü),Toplam (Görüntü),Oran (%),Toplam Hasta
+0,Benign Mass,640,136,136,912,25.57,479
+1,Malignant Mass,549,117,118,784,21.98,431
+2,Benign Calcification,838,180,180,1198,33.59,420
+3,Malignant Calcification,472,101,100,673,18.87,343
+-,TOPLAM,2499,534,534,3567,100.0,1566

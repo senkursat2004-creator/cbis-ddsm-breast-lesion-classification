@@ -1,0 +1,15 @@
+{
+  "weights_ordered": [
+    0.976172,
+    1.137978,
+    0.745525,
+    1.323623
+  ],
+  "weights_by_class": {
+    "Benign Mass": 0.976172,
+    "Malignant Mass": 1.137978,
+    "Benign Calcification": 0.745525,
+    "Malignant Calcification": 1.323623
+  },
+  "formula": "N_train / (num_classes * count_c)"
+}

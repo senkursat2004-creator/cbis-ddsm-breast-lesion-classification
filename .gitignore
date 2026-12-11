@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Ham CBIS-DDSM veri seti (~5 GB) ve arşivler
+data/cbis-ddsm/
+data/*.zip
+
+# PyTorch önceden eğitilmiş model önbelleği (~50 MB)
+pretrained_cache/
+
+# Eğitilmiş model ağırlıkları (~71 MB toplam).
+# Ağırlıkları GitHub deposuna doğrudan eklemek isterseniz aşağıdaki satırı yorum satırına (#) alın:
+outputs/checkpoints/*.pth
+
+# İşletim sistemi & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

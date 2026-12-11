@@ -1,0 +1,30 @@
+{
+  "model_name": "efficientnet_b0",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "total_params": 4012672,
+  "trainable_params": 4012672,
+  "epochs_configured": 40,
+  "epochs_ran": 13,
+  "best_epoch": 3,
+  "best_val_loss": 0.951106,
+  "best_val_acc": 0.668539,
+  "best_val_macro_f1": 0.658099,
+  "training_time_sec": 462.89,
+  "training_time_str": "7 dk 43 sn",
+  "hyperparams": {
+    "batch_size": 16,
+    "lr": 0.0001,
+    "weight_decay": 0.0005,
+    "dropout": 0.3,
+    "label_smoothing": 0.1,
+    "patience": 10,
+    "monitor": "val_macro_f1",
+    "image_size": 224,
+    "use_class_weights": true,
+    "use_amp": true,
+    "seed": 42
+  },
+  "checkpoint_path": "C:\\Users\\Acer\\Desktop\\MakineÖğrenmesiProje\\outputs\\checkpoints\\efficientnet_b0_best.pth",
+  "history_csv_path": "C:\\Users\\Acer\\Desktop\\MakineÖğrenmesiProje\\outputs\\logs\\efficientnet_b0_history.csv"
+}

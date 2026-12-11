@@ -1,0 +1,5 @@
+Sınıf No,Sınıf Adı,Precision,Recall,F1-Score,Örnek Sayısı
+0,Benign Mass,0.7522,0.625,0.6827,136
+1,Malignant Mass,0.5811,0.7288,0.6466,118
+2,Benign Calcification,0.7219,0.75,0.7357,180
+3,Malignant Calcification,0.5349,0.46,0.4946,100

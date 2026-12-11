@@ -1,0 +1,266 @@
+[
+  {
+    "model_key": "densenet121",
+    "Model": "DenseNet121",
+    "Accuracy": 0.661,
+    "Macro Precision": 0.6595,
+    "Macro Recall": 0.6517,
+    "Macro F1-Score": 0.6484,
+    "Eğitim Süresi": "16 dk 08 sn",
+    "training_time_sec": 968.04,
+    "best_epoch": 7,
+    "confusion_matrix": [
+      [
+        82,
+        51,
+        0,
+        3
+      ],
+      [
+        22,
+        90,
+        2,
+        4
+      ],
+      [
+        3,
+        17,
+        128,
+        32
+      ],
+      [
+        1,
+        7,
+        39,
+        53
+      ]
+    ],
+    "per_class": [
+      {
+        "Sınıf No": 0,
+        "Sınıf Adı": "Benign Mass",
+        "Precision": 0.7593,
+        "Recall": 0.6029,
+        "F1-Score": 0.6721,
+        "Örnek Sayısı": 136
+      },
+      {
+        "Sınıf No": 1,
+        "Sınıf Adı": "Malignant Mass",
+        "Precision": 0.5455,
+        "Recall": 0.7627,
+        "F1-Score": 0.636,
+        "Örnek Sayısı": 118
+      },
+      {
+        "Sınıf No": 2,
+        "Sınıf Adı": "Benign Calcification",
+        "Precision": 0.7574,
+        "Recall": 0.7111,
+        "F1-Score": 0.7335,
+        "Örnek Sayısı": 180
+      },
+      {
+        "Sınıf No": 3,
+        "Sınıf Adı": "Malignant Calcification",
+        "Precision": 0.5761,
+        "Recall": 0.53,
+        "F1-Score": 0.5521,
+        "Örnek Sayısı": 100
+      }
+    ],
+    "top_confusions": [
+      {
+        "true_class": "Benign Mass",
+        "predicted_class": "Malignant Mass",
+        "count": 51
+      },
+      {
+        "true_class": "Malignant Calcification",
+        "predicted_class": "Benign Calcification",
+        "count": 39
+      },
+      {
+        "true_class": "Benign Calcification",
+        "predicted_class": "Malignant Calcification",
+        "count": 32
+      }
+    ]
+  },
+  {
+    "model_key": "efficientnet_b0",
+    "Model": "EfficientNetB0",
+    "Accuracy": 0.6835,
+    "Macro Precision": 0.6695,
+    "Macro Recall": 0.673,
+    "Macro F1-Score": 0.6684,
+    "Eğitim Süresi": "7 dk 43 sn",
+    "training_time_sec": 462.89,
+    "best_epoch": 3,
+    "confusion_matrix": [
+      [
+        114,
+        18,
+        2,
+        2
+      ],
+      [
+        37,
+        69,
+        4,
+        8
+      ],
+      [
+        6,
+        11,
+        124,
+        39
+      ],
+      [
+        5,
+        7,
+        30,
+        58
+      ]
+    ],
+    "per_class": [
+      {
+        "Sınıf No": 0,
+        "Sınıf Adı": "Benign Mass",
+        "Precision": 0.7037,
+        "Recall": 0.8382,
+        "F1-Score": 0.7651,
+        "Örnek Sayısı": 136
+      },
+      {
+        "Sınıf No": 1,
+        "Sınıf Adı": "Malignant Mass",
+        "Precision": 0.6571,
+        "Recall": 0.5847,
+        "F1-Score": 0.6188,
+        "Örnek Sayısı": 118
+      },
+      {
+        "Sınıf No": 2,
+        "Sınıf Adı": "Benign Calcification",
+        "Precision": 0.775,
+        "Recall": 0.6889,
+        "F1-Score": 0.7294,
+        "Örnek Sayısı": 180
+      },
+      {
+        "Sınıf No": 3,
+        "Sınıf Adı": "Malignant Calcification",
+        "Precision": 0.5421,
+        "Recall": 0.58,
+        "F1-Score": 0.5604,
+        "Örnek Sayısı": 100
+      }
+    ],
+    "top_confusions": [
+      {
+        "true_class": "Benign Calcification",
+        "predicted_class": "Malignant Calcification",
+        "count": 39
+      },
+      {
+        "true_class": "Malignant Mass",
+        "predicted_class": "Benign Mass",
+        "count": 37
+      },
+      {
+        "true_class": "Malignant Calcification",
+        "predicted_class": "Benign Calcification",
+        "count": 30
+      }
+    ]
+  },
+  {
+    "model_key": "densenet121_cbam",
+    "Model": "DenseNet121 + CBAM",
+    "Accuracy": 0.6592,
+    "Macro Precision": 0.6475,
+    "Macro Recall": 0.641,
+    "Macro F1-Score": 0.6399,
+    "Eğitim Süresi": "33 dk 14 sn",
+    "training_time_sec": 1994.15,
+    "best_epoch": 23,
+    "confusion_matrix": [
+      [
+        85,
+        44,
+        5,
+        2
+      ],
+      [
+        24,
+        86,
+        3,
+        5
+      ],
+      [
+        1,
+        11,
+        135,
+        33
+      ],
+      [
+        3,
+        7,
+        44,
+        46
+      ]
+    ],
+    "per_class": [
+      {
+        "Sınıf No": 0,
+        "Sınıf Adı": "Benign Mass",
+        "Precision": 0.7522,
+        "Recall": 0.625,
+        "F1-Score": 0.6827,
+        "Örnek Sayısı": 136
+      },
+      {
+        "Sınıf No": 1,
+        "Sınıf Adı": "Malignant Mass",
+        "Precision": 0.5811,
+        "Recall": 0.7288,
+        "F1-Score": 0.6466,
+        "Örnek Sayısı": 118
+      },
+      {
+        "Sınıf No": 2,
+        "Sınıf Adı": "Benign Calcification",
+        "Precision": 0.7219,
+        "Recall": 0.75,
+        "F1-Score": 0.7357,
+        "Örnek Sayısı": 180
+      },
+      {
+        "Sınıf No": 3,
+        "Sınıf Adı": "Malignant Calcification",
+        "Precision": 0.5349,
+        "Recall": 0.46,
+        "F1-Score": 0.4946,
+        "Örnek Sayısı": 100
+      }
+    ],
+    "top_confusions": [
+      {
+        "true_class": "Benign Mass",
+        "predicted_class": "Malignant Mass",
+        "count": 44
+      },
+      {
+        "true_class": "Malignant Calcification",
+        "predicted_class": "Benign Calcification",
+        "count": 44
+      },
+      {
+        "true_class": "Benign Calcification",
+        "predicted_class": "Malignant Calcification",
+        "count": 33
+      }
+    ]
+  }
+]
